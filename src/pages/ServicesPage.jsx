@@ -7,9 +7,6 @@ export default function ServicesPage({ setPage }) {
 
       <style>{`
 
-        /* ═══════════════════════════════════════
-           SERVICE GRID CARDS (sn-card)
-        ═══════════════════════════════════════ */
         .sn-card {
           transition: transform .28s ease, box-shadow .28s ease;
           cursor: pointer;
@@ -46,9 +43,6 @@ export default function ServicesPage({ setPage }) {
           opacity: .8;
         }
 
-        /* ═══════════════════════════════════════
-           CTA BUTTON
-        ═══════════════════════════════════════ */
         .btn-gold-lg {
           background: var(--gold);
           color: var(--navy);
