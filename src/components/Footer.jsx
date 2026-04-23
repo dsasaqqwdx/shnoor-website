@@ -78,7 +78,13 @@ export default function Footer(props) {
                 <img
                   src={logo}
                   alt="SHNOOR International"
-                  style={{ height: "60px", width: "auto", filter: "brightness(0) invert(1)" }}
+                  style={{ 
+  height: "100px", 
+  width: "auto", 
+  background: "#fff", 
+  padding: "8px 12px", 
+  borderRadius: "16px" 
+}}
                 />
               </div>
               <p>Bridging innovation and trade with expert IT solutions and global reach. Headquartered in Muscat, Oman.</p>
